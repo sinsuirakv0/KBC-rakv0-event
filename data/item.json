@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/11/25 00:04:00",
+  "updatedAt": "26/12/02 16:25:01",
   "data": [
     {
       "header": {
@@ -1174,90 +1174,6 @@
       "header": {
         "startDate": "20261112",
         "startTime": "1100",
-        "endDate": "20261129",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 2517,
-        "giftType": 301,
-        "giftAmount": 0,
-        "title": "←全画面告知の表示と同時に付与する",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261112\t1100\t20261129\t1100\t160000\t999999\t0\t0\t2517\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261112",
-        "startTime": "1100",
-        "endDate": "20261129",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 2518,
-        "giftType": 302,
-        "giftAmount": 0,
-        "title": "←全画面告知の表示と同時に付与する",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261112\t1100\t20261129\t1100\t160000\t999999\t0\t0\t2518\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261112",
-        "startTime": "1100",
-        "endDate": "20261128",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 51786,
-        "giftType": 831,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261112\t1100\t20261128\t1100\t160000\t999999\t0\t0\t51786\t831\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261112",
-        "startTime": "1100",
-        "endDate": "20261128",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 51787,
-        "giftType": 832,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261112\t1100\t20261128\t1100\t160000\t999999\t0\t0\t51787\t832\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261112",
-        "startTime": "1100",
         "endDate": "20261225",
         "endTime": "1100",
         "minVersion": "160000",
@@ -1298,27 +1214,6 @@
     },
     {
       "header": {
-        "startDate": "20261113",
-        "startTime": "1100",
-        "endDate": "20261127",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 51789,
-        "giftType": 837,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261113\t1100\t20261127\t1100\t160000\t999999\t0\t0\t51789\t837\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
         "startDate": "20261116",
         "startTime": "1100",
         "endDate": "20261208",
@@ -1337,27 +1232,6 @@
         "repeatFlag": 1
       },
       "raw": "20261116\t1100\t20261208\t1100\t160000\t999999\t0\t0\t85005\t11036\t0\t\t\t0\t0\t1\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261123",
-        "startTime": "000",
-        "endDate": "20261124",
-        "endTime": "000",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 2519,
-        "giftType": 203,
-        "giftAmount": 1,
-        "title": "勤労感謝の日記念☆",
-        "message": "祝日感謝！勤労感謝の日を記念して<br>レアチケット1枚をプレゼント！",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261123\t000\t20261124\t000\t160000\t999999\t0\t0\t2519\t203\t1\t勤労感謝の日記念☆\t祝日感謝！勤労感謝の日を記念して<br>レアチケット1枚をプレゼント！\t7\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
@@ -1505,6 +1379,27 @@
         "repeatFlag": 2
       },
       "raw": "20261201\t000\t20261225\t1100\t160000\t999999\t0\t0\t51794\t835\t0\t\t\t7\t0\t2\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261201",
+        "startTime": "1100",
+        "endDate": "20261212",
+        "endTime": "000",
+        "minVersion": "160100",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51797,
+        "giftType": 854,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261201\t1100\t20261212\t000\t160100\t999999\t0\t0\t51797\t854\t0\t\t\t3\t0\t0\t0\t0\t0\t0"
     }
   ]
 }
