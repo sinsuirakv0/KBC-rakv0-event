@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/02 16:25:01",
+  "updatedAt": "26/12/08 16:19:31",
   "data": [
     {
       "header": {
@@ -1237,8 +1237,8 @@
       "header": {
         "startDate": "20261129",
         "startTime": "1100",
-        "endDate": "20300101",
-        "endTime": "000",
+        "endDate": "20261213",
+        "endTime": "1100",
         "minVersion": "160000",
         "maxVersion": "999999"
       },
@@ -1252,14 +1252,14 @@
         "url": "",
         "repeatFlag": 0
       },
-      "raw": "20261129\t1100\t20300101\t000\t160000\t999999\t0\t0\t2521\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+      "raw": "20261129\t1100\t20261213\t1100\t160000\t999999\t0\t0\t2521\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
         "startDate": "20261129",
         "startTime": "1100",
-        "endDate": "20300101",
-        "endTime": "000",
+        "endDate": "20261213",
+        "endTime": "1100",
         "minVersion": "160000",
         "maxVersion": "999999"
       },
@@ -1273,7 +1273,7 @@
         "url": "",
         "repeatFlag": 0
       },
-      "raw": "20261129\t1100\t20300101\t000\t160000\t999999\t0\t0\t2522\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+      "raw": "20261129\t1100\t20261213\t1100\t160000\t999999\t0\t0\t2522\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
@@ -1400,6 +1400,111 @@
         "repeatFlag": 0
       },
       "raw": "20261201\t1100\t20261212\t000\t160100\t999999\t0\t0\t51797\t854\t0\t\t\t3\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261213",
+        "startTime": "1100",
+        "endDate": "20300101",
+        "endTime": "0",
+        "minVersion": "160000",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2523,
+        "giftType": 301,
+        "giftAmount": 0,
+        "title": "←全画面告知の表示と同時に付与する",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261213\t1100\t20300101\t0\t160000\t999999\t0\t0\t2523\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261213",
+        "startTime": "1100",
+        "endDate": "20300101",
+        "endTime": "0",
+        "minVersion": "160000",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2524,
+        "giftType": 302,
+        "giftAmount": 0,
+        "title": "←全画面告知の表示と同時に付与する",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261213\t1100\t20300101\t0\t160000\t999999\t0\t0\t2524\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261212",
+        "startTime": "1100",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160000",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51795,
+        "giftType": 831,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261212\t1100\t20261225\t1100\t160000\t999999\t0\t0\t51795\t831\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261212",
+        "startTime": "1100",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160000",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51796,
+        "giftType": 832,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261212\t1100\t20261225\t1100\t160000\t999999\t0\t0\t51796\t832\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261216",
+        "startTime": "1100",
+        "endDate": "20270108",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 85006,
+        "giftType": 11038,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 1
+      },
+      "raw": "20261216\t1100\t20270108\t1100\t160003\t999999\t0\t0\t85006\t11038\t0\t\t\t0\t0\t1\t0\t0\t0\t0"
     }
   ]
 }
