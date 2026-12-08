@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/02 16:25:10",
+  "updatedAt": "26/12/08 16:19:46",
   "data": [
     {
       "header": {
@@ -13951,14 +13951,14 @@
         "startTime": "1100",
         "endDate": "20261225",
         "endTime": "1100",
-        "minVersion": "160003",
+        "minVersion": "160004",
         "maxVersion": "999999"
       },
       "timeBlocks": [],
       "stageIds": [
         39002
       ],
-      "raw": "20261120\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t39002\t0"
+      "raw": "20261120\t1100\t20261225\t1100\t160004\t999999\t0\t0\t1\t39002\t0"
     },
     {
       "header": {
@@ -14011,79 +14011,17 @@
     {
       "header": {
         "startDate": "20261127",
-        "startTime": "000",
-        "endDate": "20261204",
-        "endTime": "000",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "stageIds": [
-        1173
-      ],
-      "raw": "20261127\t000\t20261204\t000\t160000\t999999\t0\t0\t1\t1173\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261127",
-        "startTime": "1100",
-        "endDate": "20261204",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "stageIds": [
-        1015,
-        1172,
-        1043,
-        1187,
-        1066,
-        1193,
-        1122,
-        1198,
-        1189,
-        1247
-      ],
-      "raw": "20261127\t1100\t20261204\t1100\t160000\t999999\t0\t0\t10\t1015\t1172\t1043\t1187\t1066\t1193\t1122\t1198\t1189\t1247\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261127",
-        "startTime": "1100",
-        "endDate": "20261204",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "stageIds": [
-        9327,
-        9329,
-        9331,
-        9333,
-        9335,
-        9337,
-        9339,
-        9341,
-        9343
-      ],
-      "raw": "20261127\t1100\t20261204\t1100\t160000\t999999\t0\t0\t9\t9327\t9329\t9331\t9333\t9335\t9337\t9339\t9341\t9343\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261127",
         "startTime": "1100",
         "endDate": "20261225",
         "endTime": "1100",
-        "minVersion": "160003",
+        "minVersion": "160004",
         "maxVersion": "999999"
       },
       "timeBlocks": [],
       "stageIds": [
         39003
       ],
-      "raw": "20261127\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t39003\t0"
+      "raw": "20261127\t1100\t20261225\t1100\t160004\t999999\t0\t0\t1\t39003\t0"
     },
     {
       "header": {
@@ -14284,14 +14222,14 @@
         "startTime": "1100",
         "endDate": "20261225",
         "endTime": "1100",
-        "minVersion": "160003",
+        "minVersion": "160004",
         "maxVersion": "999999"
       },
       "timeBlocks": [],
       "stageIds": [
         39004
       ],
-      "raw": "20261204\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t39004\t0"
+      "raw": "20261204\t1100\t20261225\t1100\t160004\t999999\t0\t0\t1\t39004\t0"
     },
     {
       "header": {
@@ -14339,6 +14277,209 @@
         24034
       ],
       "raw": "20261204\t1100\t20261211\t1100\t160003\t999999\t0\t0\t1\t24034\t1"
+    },
+    {
+      "header": {
+        "startDate": "20261210",
+        "startTime": "1100",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        18008
+      ],
+      "raw": "20261210\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t18008\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "0",
+        "endDate": "20261218",
+        "endTime": "0",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        1173
+      ],
+      "raw": "20261211\t0\t20261218\t0\t160003\t999999\t0\t0\t1\t1173\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "1100",
+        "endDate": "20261218",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        1119,
+        1128,
+        1201,
+        1205,
+        1215,
+        1252,
+        1305,
+        1306,
+        1433
+      ],
+      "raw": "20261211\t1100\t20261218\t1100\t160003\t999999\t0\t0\t9\t1119\t1128\t1201\t1205\t1215\t1252\t1305\t1306\t1433\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "1100",
+        "endDate": "20261218",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        9163,
+        9164,
+        9211,
+        9232,
+        9234,
+        9238,
+        9322,
+        9323,
+        9324
+      ],
+      "raw": "20261211\t1100\t20261218\t1100\t160003\t999999\t0\t0\t9\t9163\t9164\t9211\t9232\t9234\t9238\t9322\t9323\t9324\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "1100",
+        "endDate": "20261218",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        1219,
+        1220,
+        1379,
+        1381,
+        1383
+      ],
+      "raw": "20261211\t1100\t20261218\t1100\t160003\t999999\t0\t0\t5\t1219\t1220\t1379\t1381\t1383\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "1100",
+        "endDate": "20261218",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        9503,
+        9504,
+        9507
+      ],
+      "raw": "20261211\t1100\t20261218\t1100\t160003\t999999\t0\t0\t3\t9503\t9504\t9507\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "1100",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        24049
+      ],
+      "raw": "20261211\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t24049\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261211",
+        "startTime": "1100",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        5011
+      ],
+      "raw": "20261211\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t5011\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261214",
+        "startTime": "1100",
+        "endDate": "20261228",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        1325,
+        24058
+      ],
+      "raw": "20261214\t1100\t20261228\t1100\t160003\t999999\t0\t0\t2\t1325\t24058\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261218",
+        "startTime": "0",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        1173
+      ],
+      "raw": "20261218\t0\t20261225\t1100\t160003\t999999\t0\t0\t1\t1173\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261216",
+        "startTime": "1100",
+        "endDate": "20270101",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        11038
+      ],
+      "raw": "20261216\t1100\t20270101\t1100\t160003\t999999\t0\t0\t1\t11038\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261218",
+        "startTime": "1100",
+        "endDate": "20261225",
+        "endTime": "1100",
+        "minVersion": "160003",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "stageIds": [
+        24038
+      ],
+      "raw": "20261218\t1100\t20261225\t1100\t160003\t999999\t0\t0\t1\t24038\t1"
     }
   ]
 }
