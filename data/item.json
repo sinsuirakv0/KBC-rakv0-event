@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/08 16:19:31",
+  "updatedAt": "26/12/11 16:10:29",
   "data": [
     {
       "header": {
@@ -1384,8 +1384,8 @@
       "header": {
         "startDate": "20261201",
         "startTime": "1100",
-        "endDate": "20261212",
-        "endTime": "000",
+        "endDate": "20261213",
+        "endTime": "0",
         "minVersion": "160100",
         "maxVersion": "999999"
       },
@@ -1399,7 +1399,7 @@
         "url": "",
         "repeatFlag": 0
       },
-      "raw": "20261201\t1100\t20261212\t000\t160100\t999999\t0\t0\t51797\t854\t0\t\t\t3\t0\t0\t0\t0\t0\t0"
+      "raw": "20261201\t1100\t20261213\t0\t160100\t999999\t0\t0\t51797\t854\t0\t\t\t3\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
