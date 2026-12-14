@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/11 16:10:29",
+  "updatedAt": "26/12/14 11:01:15",
   "data": [
     {
       "header": {
@@ -1379,27 +1379,6 @@
         "repeatFlag": 2
       },
       "raw": "20261201\t000\t20261225\t1100\t160000\t999999\t0\t0\t51794\t835\t0\t\t\t7\t0\t2\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261201",
-        "startTime": "1100",
-        "endDate": "20261213",
-        "endTime": "0",
-        "minVersion": "160100",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 51797,
-        "giftType": 854,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261201\t1100\t20261213\t0\t160100\t999999\t0\t0\t51797\t854\t0\t\t\t3\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
