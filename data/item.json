@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/14 11:01:15",
+  "updatedAt": "26/12/17 13:40:38",
   "data": [
     {
       "header": {
@@ -1214,69 +1214,6 @@
     },
     {
       "header": {
-        "startDate": "20261116",
-        "startTime": "1100",
-        "endDate": "20261208",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 85005,
-        "giftType": 11036,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 1
-      },
-      "raw": "20261116\t1100\t20261208\t1100\t160000\t999999\t0\t0\t85005\t11036\t0\t\t\t0\t0\t1\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261129",
-        "startTime": "1100",
-        "endDate": "20261213",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 2521,
-        "giftType": 301,
-        "giftAmount": 0,
-        "title": "←全画面告知の表示と同時に付与する",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261129\t1100\t20261213\t1100\t160000\t999999\t0\t0\t2521\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261129",
-        "startTime": "1100",
-        "endDate": "20261213",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 2522,
-        "giftType": 302,
-        "giftAmount": 0,
-        "title": "←全画面告知の表示と同時に付与する",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261129\t1100\t20261213\t1100\t160000\t999999\t0\t0\t2522\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
         "startDate": "20261127",
         "startTime": "1100",
         "endDate": "20261225",
@@ -1295,48 +1232,6 @@
         "repeatFlag": 0
       },
       "raw": "20261127\t1100\t20261225\t1100\t160000\t999999\t0\t0\t51790\t829\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261128",
-        "startTime": "1100",
-        "endDate": "20261212",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 51791,
-        "giftType": 831,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261128\t1100\t20261212\t1100\t160000\t999999\t0\t0\t51791\t831\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261128",
-        "startTime": "1100",
-        "endDate": "20261212",
-        "endTime": "1100",
-        "minVersion": "160000",
-        "maxVersion": "999999"
-      },
-      "timeBlocks": [],
-      "gift": {
-        "eventId": 51792,
-        "giftType": 832,
-        "giftAmount": 0,
-        "title": "",
-        "message": "",
-        "url": "",
-        "repeatFlag": 0
-      },
-      "raw": "20261128\t1100\t20261212\t1100\t160000\t999999\t0\t0\t51792\t832\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
@@ -1484,6 +1379,48 @@
         "repeatFlag": 1
       },
       "raw": "20261216\t1100\t20270108\t1100\t160003\t999999\t0\t0\t85006\t11038\t0\t\t\t0\t0\t1\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261224",
+        "startTime": "0",
+        "endDate": "20261225",
+        "endTime": "0",
+        "minVersion": "160100",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51798,
+        "giftType": 203,
+        "giftAmount": 1,
+        "title": "クリスマスイブ☆",
+        "message": "クリスマスイブ！ニャンタクロースからの贈り物！！<br>レアチケット1枚をプレゼント！",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261224\t0\t20261225\t0\t160100\t999999\t0\t0\t51798\t203\t1\tクリスマスイブ☆\tクリスマスイブ！ニャンタクロースからの贈り物！！<br>レアチケット1枚をプレゼント！\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "000",
+        "endDate": "20261226",
+        "endTime": "000",
+        "minVersion": "160100",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51799,
+        "giftType": 203,
+        "giftAmount": 1,
+        "title": "メリークリスマス☆",
+        "message": "メリークリスマス！ニャンタクロースからの贈り物！！<br>レアチケット1枚をプレゼント！",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261225\t000\t20261226\t000\t160100\t999999\t0\t0\t51799\t203\t1\tメリークリスマス☆\tメリークリスマス！ニャンタクロースからの贈り物！！<br>レアチケット1枚をプレゼント！\t7\t0\t0\t0\t0\t0\t0"
     }
   ]
 }
