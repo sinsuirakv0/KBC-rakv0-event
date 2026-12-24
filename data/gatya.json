@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/17 13:40:37",
+  "updatedAt": "26/12/24 14:05:00",
   "data": [
     {
       "header": {
@@ -783,96 +783,6 @@
     },
     {
       "header": {
-        "startDate": "20261214",
-        "startTime": "1100",
-        "endDate": "20261217",
-        "endTime": "1100",
-        "minVersion": "160003",
-        "maxVersion": "999999",
-        "gachaType": 1,
-        "gachaCount": 3
-      },
-      "gachas": [
-        {
-          "id": 1043,
-          "price": 150,
-          "flags": 16384,
-          "rates": {
-            "normal": 0,
-            "rare": 6970,
-            "superRare": 2500,
-            "uberRare": 500,
-            "legendRare": 30,
-            "featured": 0
-          },
-          "guaranteed": false,
-          "message": "爆波攻撃を持つキャラクター「風魔小太郎」登場！★詳細はバナーをタップ!!"
-        }
-      ],
-      "raw": "20261214\t1100\t20261217\t1100\t160003\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1043\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t爆波攻撃を持つキャラクター「風魔小太郎」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261216",
-        "startTime": "1100",
-        "endDate": "20261219",
-        "endTime": "1100",
-        "minVersion": "160003",
-        "maxVersion": "999999",
-        "gachaType": 1,
-        "gachaCount": 1
-      },
-      "gachas": [
-        {
-          "id": 1093,
-          "price": 150,
-          "flags": 0,
-          "rates": {
-            "normal": 0,
-            "rare": 6970,
-            "superRare": 2500,
-            "uberRare": 500,
-            "legendRare": 30,
-            "featured": 0
-          },
-          "guaranteed": false,
-          "message": "14周年記念！感謝の気持ちを込めた特別なガチャ！★詳細はバナーをタップ!!"
-        }
-      ],
-      "raw": "20261216\t1100\t20261219\t1100\t160003\t999999\t0\t0\t1\t1\t1093\t150\t0\t0\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t14周年記念！感謝の気持ちを込めた特別なガチャ！★詳細はバナーをタップ!!\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261217",
-        "startTime": "1100",
-        "endDate": "20261219",
-        "endTime": "1100",
-        "minVersion": "160003",
-        "maxVersion": "999999",
-        "gachaType": 1,
-        "gachaCount": 3
-      },
-      "gachas": [
-        {
-          "id": 1083,
-          "price": 150,
-          "flags": 16384,
-          "rates": {
-            "normal": 0,
-            "rare": 6970,
-            "superRare": 2500,
-            "uberRare": 500,
-            "legendRare": 30,
-            "featured": 0
-          },
-          "guaranteed": false,
-          "message": "2つの属性にめっぽう強い「いなばの白うさぎ」登場！★詳細はバナーをタップ!!"
-        }
-      ],
-      "raw": "20261217\t1100\t20261219\t1100\t160003\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1083\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t2つの属性にめっぽう強い「いなばの白うさぎ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
         "startDate": "20261219",
         "startTime": "1100",
         "endDate": "20261225",
@@ -903,66 +813,6 @@
     },
     {
       "header": {
-        "startDate": "20261219",
-        "startTime": "1100",
-        "endDate": "20261221",
-        "endTime": "1100",
-        "minVersion": "160100",
-        "maxVersion": "999999",
-        "gachaType": 1,
-        "gachaCount": 3
-      },
-      "gachas": [
-        {
-          "id": 1021,
-          "price": 150,
-          "flags": 16384,
-          "rates": {
-            "normal": 0,
-            "rare": 6970,
-            "superRare": 2500,
-            "uberRare": 500,
-            "legendRare": 30,
-            "featured": 0
-          },
-          "guaranteed": false,
-          "message": "浮いてる敵にめっぽう強いキャラ「獅子番長ラクレス」登場！★詳細はバナーをタップ!!"
-        }
-      ],
-      "raw": "20261219\t1100\t20261221\t1100\t160100\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1021\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t浮いてる敵にめっぽう強いキャラ「獅子番長ラクレス」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
-        "startDate": "20261221",
-        "startTime": "1100",
-        "endDate": "20261223",
-        "endTime": "1100",
-        "minVersion": "160100",
-        "maxVersion": "999999",
-        "gachaType": 1,
-        "gachaCount": 3
-      },
-      "gachas": [
-        {
-          "id": 991,
-          "price": 150,
-          "flags": 16384,
-          "rates": {
-            "normal": 0,
-            "rare": 6970,
-            "superRare": 2500,
-            "uberRare": 500,
-            "legendRare": 30,
-            "featured": 0
-          },
-          "guaranteed": false,
-          "message": "波動攻撃と召喚能力を持つ「韋駄天スカンダ」登場！★詳細はバナーをタップ!!"
-        }
-      ],
-      "raw": "20261221\t1100\t20261223\t1100\t160100\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t991\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t波動攻撃と召喚能力を持つ「韋駄天スカンダ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
-    },
-    {
-      "header": {
         "startDate": "20261223",
         "startTime": "1100",
         "endDate": "20261225",
@@ -990,6 +840,786 @@
         }
       ],
       "raw": "20261223\t1100\t20261225\t1100\t160100\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t986\t150\t0\t16384\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t進化後に召喚能力を持つキャラクター「マモルガ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "1100",
+        "endDate": "20270101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 0,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 65,
+          "price": 0,
+          "flags": 2,
+          "rates": {
+            "normal": 500,
+            "rare": 6900,
+            "superRare": 2000,
+            "uberRare": 500,
+            "legendRare": 100,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "高確率でキャッツアイが手に入るイベント限定特別ガチャ！"
+        }
+      ],
+      "raw": "20261225\t1100\t20270101\t000\t160101\t999999\t0\t0\t0\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t65\t0\t0\t2\t500\t0\t6900\t0\t2000\t0\t500\t0\t100\t0\t高確率でキャッツアイが手に入るイベント限定特別ガチャ！\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "1100",
+        "endDate": "20261228",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 940,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 7000,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "一部クリスマス限定キャラクターの本能追加！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20261225\t1100\t20261228\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t940\t150\t0\t4216\t0\t0\t7000\t0\t2500\t0\t500\t1\t0\t0\t一部クリスマス限定キャラクターの本能追加！★詳細はバナーをタップ!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "1100",
+        "endDate": "20261228",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 979,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "爆波攻撃と召喚能力を持つ「曲射砲台ランチャーズ」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20261225\t1100\t20261228\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t979\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t1\t30\t0\t爆波攻撃と召喚能力を持つ「曲射砲台ランチャーズ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261228",
+        "startTime": "1100",
+        "endDate": "20270101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 1
+      },
+      "gachas": [
+        {
+          "id": 1078,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6770,
+            "superRare": 2500,
+            "uberRare": 700,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "季節キャラクターが一堂に集結!!★超激レア出現率アップの「超国王祭」!!"
+        }
+      ],
+      "raw": "20261228\t1100\t20270101\t000\t160101\t999999\t0\t0\t1\t1\t1078\t150\t0\t4216\t0\t0\t6770\t0\t2500\t0\t700\t0\t30\t0\t季節キャラクターが一堂に集結!!★超激レア出現率アップの「超国王祭」!!\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261228",
+        "startTime": "1100",
+        "endDate": "20261230",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 696,
+          "price": 150,
+          "flags": 4220,
+          "rates": {
+            "normal": 0,
+            "rare": 7000,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "赤い敵対策はお任せ！限定キャラも登場する特別版！★おまけアップイベント開催中!!"
+        }
+      ],
+      "raw": "20261228\t1100\t20261230\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t696\t150\t0\t4220\t0\t0\t7000\t0\t2500\t0\t500\t0\t0\t0\t赤い敵対策はお任せ！限定キャラも登場する特別版！★おまけアップイベント開催中!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261228",
+        "startTime": "1100",
+        "endDate": "20261230",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 1015,
+          "price": 150,
+          "flags": 20600,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "召喚能力を持つキャラクター「魔導師シドミ」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20261228\t1100\t20261230\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1015\t150\t0\t20600\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t召喚能力を持つキャラクター「魔導師シドミ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261230",
+        "startTime": "1100",
+        "endDate": "20270101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 452,
+          "price": 150,
+          "flags": 4220,
+          "rates": {
+            "normal": 0,
+            "rare": 7000,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "浮いてる敵に対して強力効果の「エアバスターズ」！★おまけアップイベント開催中!!"
+        }
+      ],
+      "raw": "20261230\t1100\t20270101\t000\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t452\t150\t0\t4220\t0\t0\t7000\t0\t2500\t0\t500\t0\t0\t0\t浮いてる敵に対して強力効果の「エアバスターズ」！★おまけアップイベント開催中!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261230",
+        "startTime": "1100",
+        "endDate": "20270101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 1067,
+          "price": 150,
+          "flags": 20600,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "赤と黒の攻撃をたまに無効化する「鉄腕！東雲寺あかね」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20261230\t1100\t20270101\t000\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1067\t150\t0\t20600\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t赤と黒の攻撃をたまに無効化する「鉄腕！東雲寺あかね」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270108",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 0,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 3,
+          "price": 0,
+          "flags": 0,
+          "rates": {
+            "normal": 400,
+            "rare": 2000,
+            "superRare": 7000,
+            "uberRare": 600,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "高確率でマタタビが手に入るイベント限定特別ガチャ！"
+        }
+      ],
+      "raw": "20270101\t000\t20270108\t1100\t160101\t999999\t0\t0\t0\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t3\t0\t300\t0\t400\t0\t2000\t0\t7000\t0\t600\t0\t0\t0\t高確率でマタタビが手に入るイベント限定特別ガチャ！\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270111",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 1
+      },
+      "gachas": [
+        {
+          "id": 1095,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6470,
+            "superRare": 2500,
+            "uberRare": 1000,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "限定超激レアキャラクター「幼獣アル」参戦！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270101\t000\t20270111\t1100\t160101\t999999\t0\t0\t1\t1\t1095\t150\t0\t4216\t0\t0\t6470\t0\t2500\t0\t1000\t0\t30\t0\t限定超激レアキャラクター「幼獣アル」参戦！★詳細はバナーをタップ!!\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20300101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 5
+      },
+      "gachas": [
+        {
+          "id": 1096,
+          "price": 0,
+          "flags": 0,
+          "rates": {
+            "normal": 0,
+            "rare": 0,
+            "superRare": 0,
+            "uberRare": 9500,
+            "legendRare": 500,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "超激レア以上のキャラクターが必ず１体手に入る「レジェンドガチャ」！"
+        }
+      ],
+      "raw": "20270101\t000\t20300101\t000\t160101\t999999\t0\t0\t1\t5\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1096\t0\t0\t0\t0\t0\t0\t0\t0\t0\t9500\t0\t500\t0\t超激レア以上のキャラクターが必ず１体手に入る「レジェンドガチャ」！\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20300101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 6
+      },
+      "gachas": [
+        {
+          "id": 1097,
+          "price": 0,
+          "flags": 0,
+          "rates": {
+            "normal": 0,
+            "rare": 0,
+            "superRare": 0,
+            "uberRare": 10000,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "超激レアのキャラクターが必ず１体手に入る「プラチナガチャ」！"
+        }
+      ],
+      "raw": "20270101\t000\t20300101\t000\t160101\t999999\t0\t0\t1\t6\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1097\t0\t0\t0\t0\t0\t0\t0\t0\t0\t10000\t0\t0\t0\t超激レアのキャラクターが必ず１体手に入る「プラチナガチャ」！\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270103",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 906,
+          "price": 150,
+          "flags": 4220,
+          "rates": {
+            "normal": 0,
+            "rare": 7000,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "メタルな敵に効果絶大！限定キャラも登場の特別版！★おまけアップイベント開催中!!"
+        }
+      ],
+      "raw": "20270101\t000\t20270103\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t906\t150\t0\t4220\t0\t0\t7000\t0\t2500\t0\t500\t0\t0\t0\tメタルな敵に効果絶大！限定キャラも登場の特別版！★おまけアップイベント開催中!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270103",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 947,
+          "price": 150,
+          "flags": 20600,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "召喚能力を持つキャラクター「特命機動アクセル」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270101\t000\t20270103\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t947\t150\t0\t20600\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t召喚能力を持つキャラクター「特命機動アクセル」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270103",
+        "startTime": "1100",
+        "endDate": "20270105",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 523,
+          "price": 150,
+          "flags": 4220,
+          "rates": {
+            "normal": 0,
+            "rare": 7000,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "敵の波動攻撃に強いキャラが揃う「波動バスターズ」！★おまけアップイベント開催中!!"
+        }
+      ],
+      "raw": "20270103\t1100\t20270105\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t523\t150\t0\t4220\t0\t0\t7000\t0\t2500\t0\t500\t0\t0\t0\t敵の波動攻撃に強いキャラが揃う「波動バスターズ」！★おまけアップイベント開催中!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270103",
+        "startTime": "1100",
+        "endDate": "20270105",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 1004,
+          "price": 150,
+          "flags": 20600,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "進化後に召喚能力を持つ「樹の精霊コモリ」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270103\t1100\t20270105\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1004\t150\t0\t20600\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t進化後に召喚能力を持つ「樹の精霊コモリ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270105",
+        "startTime": "1100",
+        "endDate": "20270108",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 772,
+          "price": 150,
+          "flags": 4220,
+          "rates": {
+            "normal": 0,
+            "rare": 7000,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 0,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "超生命体に強いキャラクターが揃う特別なガチャ！★おまけアップイベント開催中!!"
+        }
+      ],
+      "raw": "20270105\t1100\t20270108\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t772\t150\t0\t4220\t0\t0\t7000\t0\t2500\t0\t500\t0\t0\t0\t超生命体に強いキャラクターが揃う特別なガチャ！★おまけアップイベント開催中!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270105",
+        "startTime": "1100",
+        "endDate": "20270108",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 1083,
+          "price": 150,
+          "flags": 20600,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "2つの属性にめっぽう強い「いなばの白うさぎ」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270105\t1100\t20270108\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1083\t150\t0\t20600\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t2つの属性にめっぽう強い「いなばの白うさぎ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270108",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 0,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 65,
+          "price": 0,
+          "flags": 2,
+          "rates": {
+            "normal": 500,
+            "rare": 6900,
+            "superRare": 2000,
+            "uberRare": 500,
+            "legendRare": 100,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "高確率でキャッツアイが手に入るイベント限定特別ガチャ！"
+        }
+      ],
+      "raw": "20270108\t1100\t20270115\t1100\t160101\t999999\t0\t0\t0\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t65\t0\t0\t2\t500\t0\t6900\t0\t2000\t0\t500\t0\t100\t0\t高確率でキャッツアイが手に入るイベント限定特別ガチャ！\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270108",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 1098,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "期間限定キャラも登場する、特別仕様の新年ガチャ！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270108\t1100\t20270115\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1098\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t0\t30\t0\t期間限定キャラも登場する、特別仕様の新年ガチャ！★詳細はバナーをタップ!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270108",
+        "startTime": "1100",
+        "endDate": "20270111",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 861,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6940,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 60,
+            "featured": 0
+          },
+          "guaranteed": false,
+          "message": "限定超激レア「ネコ王女」含む女性キャラ中心の特別ガチャ! 伝説レアのみ出現率2倍!!"
+        }
+      ],
+      "raw": "20270108\t1100\t20270111\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t861\t150\t0\t4216\t0\t0\t6940\t0\t2500\t0\t500\t0\t60\t0\t限定超激レア「ネコ王女」含む女性キャラ中心の特別ガチャ! 伝説レアのみ出現率2倍!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270111",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 1
+      },
+      "gachas": [
+        {
+          "id": 1098,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "期間限定キャラも登場する、特別仕様の新年ガチャ！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270111\t1100\t20270115\t1100\t160101\t999999\t0\t0\t1\t1\t1098\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t1\t30\t0\t期間限定キャラも登場する、特別仕様の新年ガチャ！★詳細はバナーをタップ!!\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270111",
+        "startTime": "1100",
+        "endDate": "20270113",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 1059,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "赤と悪魔に超ダメージを与える「嵐竜機ヴォルネード」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270111\t1100\t20270113\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1059\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t1\t30\t0\t赤と悪魔に超ダメージを与える「嵐竜機ヴォルネード」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270111",
+        "startTime": "1100",
+        "endDate": "20270113",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 1067,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "赤と黒の攻撃をたまに無効化する「鉄腕！東雲寺あかね」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270111\t1100\t20270113\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1067\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t1\t30\t0\t赤と黒の攻撃をたまに無効化する「鉄腕！東雲寺あかね」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270113",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 2
+      },
+      "gachas": [
+        {
+          "id": 1043,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "爆波攻撃を持つキャラクター「風魔小太郎」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270113\t1100\t20270115\t1100\t160101\t999999\t0\t0\t1\t2\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1043\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t1\t30\t0\t爆波攻撃を持つキャラクター「風魔小太郎」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270113",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999",
+        "gachaType": 1,
+        "gachaCount": 3
+      },
+      "gachas": [
+        {
+          "id": 1015,
+          "price": 150,
+          "flags": 4216,
+          "rates": {
+            "normal": 0,
+            "rare": 6970,
+            "superRare": 2500,
+            "uberRare": 500,
+            "legendRare": 30,
+            "featured": 0
+          },
+          "guaranteed": true,
+          "message": "召喚能力を持つキャラクター「魔導師シドミ」登場！★詳細はバナーをタップ!!"
+        }
+      ],
+      "raw": "20270113\t1100\t20270115\t1100\t160101\t999999\t0\t0\t1\t3\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t-1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t\t1015\t150\t0\t4216\t0\t0\t6970\t0\t2500\t0\t500\t1\t30\t0\t召喚能力を持つキャラクター「魔導師シドミ」登場！★詳細はバナーをタップ!!\t0\t0\t0\t0\t0\t0"
     }
   ]
 }
