@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/17 13:40:38",
+  "updatedAt": "26/12/24 14:05:09",
   "data": [
     {
       "header": {
@@ -1279,7 +1279,7 @@
       "header": {
         "startDate": "20261213",
         "startTime": "1100",
-        "endDate": "20300101",
+        "endDate": "20270101",
         "endTime": "0",
         "minVersion": "160000",
         "maxVersion": "999999"
@@ -1294,13 +1294,13 @@
         "url": "",
         "repeatFlag": 0
       },
-      "raw": "20261213\t1100\t20300101\t0\t160000\t999999\t0\t0\t2523\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+      "raw": "20261213\t1100\t20270101\t0\t160000\t999999\t0\t0\t2523\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
         "startDate": "20261213",
         "startTime": "1100",
-        "endDate": "20300101",
+        "endDate": "20270101",
         "endTime": "0",
         "minVersion": "160000",
         "maxVersion": "999999"
@@ -1315,7 +1315,7 @@
         "url": "",
         "repeatFlag": 0
       },
-      "raw": "20261213\t1100\t20300101\t0\t160000\t999999\t0\t0\t2524\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+      "raw": "20261213\t1100\t20270101\t0\t160000\t999999\t0\t0\t2524\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
     },
     {
       "header": {
@@ -1421,6 +1421,279 @@
         "repeatFlag": 0
       },
       "raw": "20261225\t000\t20261226\t000\t160100\t999999\t0\t0\t51799\t203\t1\tメリークリスマス☆\tメリークリスマス！ニャンタクロースからの贈り物！！<br>レアチケット1枚をプレゼント！\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20300101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2525,
+        "giftType": 301,
+        "giftAmount": 0,
+        "title": "←全画面告知の表示と同時に付与する",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270101\t000\t20300101\t000\t160101\t999999\t0\t0\t2525\t301\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20300101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2526,
+        "giftType": 302,
+        "giftAmount": 0,
+        "title": "←全画面告知の表示と同時に付与する",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270101\t000\t20300101\t000\t160101\t999999\t0\t0\t2526\t302\t0\t←全画面告知の表示と同時に付与する\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "1100",
+        "endDate": "20270101",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51800,
+        "giftType": 827,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261225\t1100\t20270101\t000\t160101\t999999\t0\t0\t51800\t827\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51801,
+        "giftType": 35042,
+        "giftAmount": 0,
+        "title": "年末年始イベント開催記念スタンプ☆",
+        "message": "年末年始イベントを記念して特別ボーナス！<br>毎日ログインして特番をチェック！1日1回便利なアイテムをゲットしよう！(1/15まで)",
+        "url": "",
+        "repeatFlag": 1
+      },
+      "raw": "20261225\t1100\t20270115\t1100\t160101\t999999\t0\t0\t51801\t35042\t0\t年末年始イベント開催記念スタンプ☆\t年末年始イベントを記念して特別ボーナス！<br>毎日ログインして特番をチェック！1日1回便利なアイテムをゲットしよう！(1/15まで)\t7\t0\t1\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20261225",
+        "startTime": "1100",
+        "endDate": "20270212",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 90014,
+        "giftType": 33000,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20261225\t1100\t20270212\t1100\t160101\t999999\t0\t0\t90014\t33000\t0\t\t\t1300\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270102",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2527,
+        "giftType": 203,
+        "giftAmount": 1,
+        "title": "謹賀新年☆2027",
+        "message": "元日から遊んでくれてありがとうにゃ♪<br>今日だけ特別！レアチケット１枚をプレゼント！",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270101\t000\t20270102\t000\t160101\t999999\t0\t0\t2527\t203\t1\t謹賀新年☆2027\t元日から遊んでくれてありがとうにゃ♪<br>今日だけ特別！レアチケット１枚をプレゼント！\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51802,
+        "giftType": 830,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270101\t000\t20270115\t1100\t160101\t999999\t0\t0\t51802\t830\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51803,
+        "giftType": 833,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270101\t000\t20270115\t1100\t160101\t999999\t0\t0\t51803\t833\t0\t\t\t300\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270101",
+        "startTime": "000",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 51804,
+        "giftType": 834,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270101\t000\t20270115\t1100\t160101\t999999\t0\t0\t51804\t834\t0\t\t\t300\t2\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270111",
+        "startTime": "000",
+        "endDate": "20270112",
+        "endTime": "000",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2528,
+        "giftType": 203,
+        "giftAmount": 1,
+        "title": "成人の日記念☆",
+        "message": "祝日感謝！成人の日を記念して<br>レアチケット1枚をプレゼント！",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270111\t000\t20270112\t000\t160101\t999999\t0\t0\t2528\t203\t1\t成人の日記念☆\t祝日感謝！成人の日を記念して<br>レアチケット1枚をプレゼント！\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270111",
+        "startTime": "1100",
+        "endDate": "20270115",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 5250,
+        "giftType": 854,
+        "giftAmount": 0,
+        "title": "",
+        "message": "",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270111\t1100\t20270115\t1100\t160101\t999999\t0\t0\t5250\t854\t0\t\t\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270114",
+        "startTime": "1100",
+        "endDate": "20270212",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2529,
+        "giftType": 203,
+        "giftAmount": 1,
+        "title": "にゃんこ大戦争14周年！Xキャンペーン",
+        "message": "キャンペーン全体のリポスト数が14,000件を突破！<br>お礼に「レアチケット」を1枚プレゼント！",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270114\t1100\t20270212\t1100\t160101\t999999\t0\t0\t2529\t203\t1\tにゃんこ大戦争14周年！Xキャンペーン\tキャンペーン全体のリポスト数が14,000件を突破！<br>お礼に「レアチケット」を1枚プレゼント！\t7\t0\t0\t0\t0\t0\t0"
+    },
+    {
+      "header": {
+        "startDate": "20270114",
+        "startTime": "1100",
+        "endDate": "20270212",
+        "endTime": "1100",
+        "minVersion": "160101",
+        "maxVersion": "999999"
+      },
+      "timeBlocks": [],
+      "gift": {
+        "eventId": 2530,
+        "giftType": 202,
+        "giftAmount": 1,
+        "title": "にゃんこ大戦争14周年！Xキャンペーン",
+        "message": "キャンペーン全体のリポスト数が14,000件を突破！<br>お礼に「にゃんこチケット」を1枚プレゼント！",
+        "url": "",
+        "repeatFlag": 0
+      },
+      "raw": "20270114\t1100\t20270212\t1100\t160101\t999999\t0\t0\t2530\t202\t1\tにゃんこ大戦争14周年！Xキャンペーン\tキャンペーン全体のリポスト数が14,000件を突破！<br>お礼に「にゃんこチケット」を1枚プレゼント！\t7\t0\t0\t0\t0\t0\t0"
     }
   ]
 }
