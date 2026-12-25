@@ -6,6 +6,6 @@ Webの画面で既に測定した結果の「共有用JSONを保存」からJSON
 
 ## 自動更新（読み取り専用の提供元）
 
-Refresh Abyss Border は10分間隔（毎時07/17/27/37/47/57分、Actionsの起動遅延あり）で開催情報を確認する。対象は開催中かつ同一rankingIdの実測結果が無い、または最新観測から10分経過した地域のみ。全対象地域分の取得をまとめ、受信が新しい観測だけを共有JSONへ追記する。期間外、取得失敗、古い応答は既存履歴を消さない。
+Refresh Abyss Border は1時間間隔（毎時50分、Actionsの起動遅延あり）で開催情報を確認する。対象は開催中かつ同一rankingIdの実測結果が無い、または最新観測から60分経過した地域のみ。全対象地域分の取得をまとめ、受信が新しい観測だけを共有JSONへ追記する。期間外、取得失敗、古い応答は既存履歴を消さない。
 
 リポジトリの Settings → Secrets and variables → Actions → Variables に、運用者が利用を許可された読み取り専用の HTTPS JSON 提供元 `ABYSS_BORDER_SOURCE_URL` を設定する。未設定時は自動更新ジョブを実行しない。Botの設定変更は不要。提供元は既存の共通APIと同じ regions/snapshot/current 形式、または `{"observations":[{"region":"jp","rankingId":123,"observedAtMs":1800000000000,"borders":[{"percentile":10,"floor":28,"remainingCharacters":13}]}]}` を返す。値は実際に測定した値と時刻に限定し、公式ランキングへのテストスコア送信・アカウント作成は自動化しない。

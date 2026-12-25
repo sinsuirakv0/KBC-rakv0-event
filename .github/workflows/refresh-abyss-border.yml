@@ -1,8 +1,8 @@
 name: Refresh Abyss Border
 on:
   schedule:
-    # 毎時00分のBot通知に向け、10分間隔で不足分だけ確認する。
-    - cron: '7,17,27,37,47,57 * * * *'
+    # 毎時00分のBot通知に向け、1時間間隔で不足分だけ確認する。
+    - cron: '50 * * * *'
   workflow_dispatch:
 permissions:
   contents: write

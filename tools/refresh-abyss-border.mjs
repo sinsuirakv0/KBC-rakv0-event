@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { mergeObservation } from "./publish-abyss-border.mjs";
 
 const REGIONS = ["jp", "en", "kr", "tw"];
-const CACHE_MS = 600000;
+const CACHE_MS = 3600000;
 const MAX_BYTES = 256 * 1024;
 const EVENTS_URL = "https://kbc-rakv0.pages.dev/api/ranking/grand-abyss-events";
 const HISTORY = new URL("../data/abyss-border.json", import.meta.url);

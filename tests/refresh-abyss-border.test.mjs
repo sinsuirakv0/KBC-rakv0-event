@@ -10,7 +10,7 @@ const row = (region = "jp", rankingId = 123, observedAtMs = now) => ({ region, r
 test("開催中の未記録・期限切れ・新開催だけ取得する", () => {
   const h = history();
   assert.deepEqual(planRefresh(schedule,h,now).targets.map(row=>row.region), ["jp"]);
-  applyObservations(h,[row("jp",123,now-599999)],now);
+  applyObservations(h,[row("jp",123,now-3599999)],now);
   assert.equal(planRefresh(schedule,h,now).targets.length,0);
   assert.equal(planRefresh(schedule,h,now+1).targets.length,1);
   const next = structuredClone(schedule);
