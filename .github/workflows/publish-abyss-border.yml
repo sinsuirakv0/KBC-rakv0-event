@@ -1,0 +1,41 @@
+name: Publish Abyss Border
+on:
+  workflow_dispatch:
+    inputs:
+      observation:
+        description: '取得済みボーダーの共有用JSON'
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: publish-abyss-border
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate and publish observation
+        env:
+          ABYSS_BORDER_OBSERVATION: ${{ inputs.observation }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node tools/publish-abyss-border.mjs
+            git add -- data/abyss-border.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Publish verified abyss border observation"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          exit 1
