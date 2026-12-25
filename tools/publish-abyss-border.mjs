@@ -8,7 +8,7 @@ const TARGETS = [100, 90, 80, 70, 60, 50, 40, 30, 20, 10, 5, 4, 3, 2, 1];
 const integer = (n, min, max = Number.MAX_SAFE_INTEGER) => Number.isSafeInteger(n) && n >= min && n <= max;
 const requireValid = (condition) => { if (!condition) throw Error("Invalid abyss border observation"); };
 
-export function mergeObservation(history, input, now = Date.now()) {
+export function mergeObservation(history, input, now = Date.now(), minimumIntervalMs = 0) {
   requireValid(history?.version === 1 && history.regions && KEYS.every(key => Array.isArray(history.regions[key])));
   requireValid(input && KEYS.includes(input.region) && integer(input.rankingId, 1) && integer(input.observedAtMs, 1, now));
   requireValid(Array.isArray(input.borders) && input.borders.length > 0 && input.borders.length <= TARGETS.length);
@@ -27,6 +27,11 @@ export function mergeObservation(history, input, now = Date.now()) {
     requireValid(JSON.stringify(duplicate) === JSON.stringify(observation));
     return history;
   }
+  // Webの自動共有は、別の実行が先に保存していた場合も最新を上書きしない。
+  if (minimumIntervalMs > 0 && previous.some(row => row.rankingId === rankingId &&
+    Number.isSafeInteger(row.observedAtMs) && observedAtMs - row.observedAtMs < minimumIntervalMs)) {
+    return history;
+  }
   history.regions[region] = [observation, ...previous].sort((a, b) => b.observedAtMs - a.observedAtMs).slice(0, 24);
   return history;
 }
@@ -36,6 +41,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const history = JSON.parse(await readFile(path, "utf8"));
   const raw = process.env.ABYSS_BORDER_OBSERVATION;
   requireValid(raw && raw.length <= 16000);
-  const result = mergeObservation(history, JSON.parse(raw));
+  const minimumIntervalMs = process.env.ABYSS_BORDER_AUTO_PUBLISH === "true" ? 600000 : 0;
+  const result = mergeObservation(history, JSON.parse(raw), Date.now(), minimumIntervalMs);
   await writeFile(path, JSON.stringify(result, null, 2) + "\n");
 }

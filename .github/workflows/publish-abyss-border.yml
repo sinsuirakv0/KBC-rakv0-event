@@ -6,6 +6,11 @@ on:
         description: '取得済みボーダーの共有用JSON'
         required: true
         type: string
+      automatic:
+        description: 'Webからの自動共有（10分以内の重複を抑止）'
+        required: false
+        default: false
+        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -23,6 +28,7 @@ jobs:
       - name: Validate and publish observation
         env:
           ABYSS_BORDER_OBSERVATION: ${{ inputs.observation }}
+          ABYSS_BORDER_AUTO_PUBLISH: ${{ inputs.automatic }}
         shell: bash
         run: |
           set -euo pipefail
