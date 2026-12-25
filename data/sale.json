@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/24 14:05:02",
+  "updatedAt": "26/12/25 12:13:29",
   "data": [
     {
       "header": {
@@ -12788,18 +12788,18 @@
     },
     {
       "header": {
-        "startDate": "20261214",
-        "startTime": "1500",
+        "startDate": "20261225",
+        "startTime": "0",
         "endDate": "20300101",
         "endTime": "0",
-        "minVersion": "160100",
+        "minVersion": "160101",
         "maxVersion": "999999"
       },
       "timeBlocks": [],
       "stageIds": [
         114
       ],
-      "raw": "20261214\t1500\t20300101\t0\t160100\t999999\t0\t0\t1\t114\t0"
+      "raw": "20261225\t0\t20300101\t0\t160101\t999999\t0\t0\t1\t114\t0"
     },
     {
       "header": {
